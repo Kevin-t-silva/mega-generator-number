@@ -3,7 +3,7 @@ from collections import Counter
 import sys
 
 
-def main():
+def main() -> None:
     if len(sys.argv) > 1:
         caminho_arquivo = sys.argv[1]
     else:
